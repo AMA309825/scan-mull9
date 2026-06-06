@@ -1,0 +1,6 @@
+{
+  "name": "مول السعودية لتجهيز العرائس",
+  "description": "الوجهة الفاخرة والأولى لتجهيز العرائس في المملكة العربية السعودية • مفروشات، أجهزة كهربائية، وأدوات منزلية",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
